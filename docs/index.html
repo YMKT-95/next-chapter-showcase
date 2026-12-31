@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Next Chapter: a personal case study in source-linked career research, explicit uncertainty and application tracking.">
+  <title>Next Chapter — Project case study</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="sample.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#"><span class="brand-mark" aria-hidden="true">N</span>Next Chapter</a>
+    <nav aria-label="Page navigation"><a href="#sample">Product sample</a><a href="#decisions">Engineering</a><a href="#scope">Scope</a></nav>
+    <span class="author">A project by Cara Tao</span>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal project / Career intelligence</p>
+        <h1>A clearer view of<br>your <em>next chapter.</em></h1>
+        <p class="hero-description">A private dashboard that brings job research, evidence and application progress together. Built around the decisions an early-career applicant actually needs to make.</p>
+        <div class="hero-actions"><a class="button primary" href="#sample">Explore the sample</a><a class="text-link" href="#decisions">Read the engineering decisions</a></div>
+        <div class="technology" aria-label="Application technologies"><span>React + TypeScript</span><span>Cloudflare Workers</span><span>D1 + Drizzle</span></div>
+      </div>
+      <aside class="project-note"><span class="note-icon" aria-hidden="true">✳</span><p class="eyebrow">The design principle</p><h2>Useful information includes what we <em>don't know.</em></h2><p>A listing's source, age and unresolved conditions matter as much as its title.</p><div class="note-bottom">Evidence first. Action follows.</div></aside>
+    </section>
+
+    <section class="sample-section wrap" id="sample" aria-labelledby="sample-heading">
+      <div class="section-title"><div><p class="eyebrow">Explore the experience</p><h2 id="sample-heading">From a listing to a next step.</h2></div><p class="section-caption">Interactive sample · Fictional data</p></div>
+      <div class="demo-disclosure"><b>This is a synthetic product sample.</b> Employers and vacancies are fictional. Filters and shortlist work in memory; nothing connects to the private app, and changes reset on reload.</div>
+      <div class="workspace">
+        <aside class="workspace-sidebar">
+          <div class="mini-brand"><span class="mini-mark" aria-hidden="true">N</span><div>Next Chapter<small>CAREER WORKSPACE</small></div></div>
+          <nav aria-label="Sample views"><button class="workspace-tab active" data-view="opportunities" aria-pressed="true"><span aria-hidden="true">▦</span>Opportunities</button><button class="workspace-tab" data-view="shortlist" aria-pressed="false"><span aria-hidden="true">▤</span>Shortlist <span class="count" id="saved-count">0</span></button><button class="workspace-tab" data-view="sources" aria-pressed="false"><span aria-hidden="true">◷</span>Sources &amp; updates</button></nav>
+          <div class="sidebar-note"><p class="eyebrow">A wider first step</p><p>Development.<br>Support. QA.<br>Implementation.</p><span>Early-career IT / NZ</span></div>
+          <div class="sample-label">FICTIONAL DEMO DATA</div>
+        </aside>
+        <div class="workspace-content">
+          <div class="workspace-topline"><span>YOUR OPPORTUNITY BOARD</span><span>Pacific / Auckland</span></div>
+          <div class="board-heading"><div><h3 id="board-heading">Make the next step an informed one.</h3><p id="board-subtitle">Relevant roles, useful evidence and clear next actions.</p></div><span class="sample-pill">Sample mode</span></div>
+          <div id="role-panel">
+            <div class="stats"><div><span>Worth exploring</span><strong>2<small>roles</small></strong></div><div><span>Verify first</span><strong>1<small>role</small></strong></div><div><span>Data principle</span><strong class="text-stat">72h<small>then recheck</small></strong></div></div>
+            <div class="board-controls"><label class="search"><span class="sr-only">Search fictional roles</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 5 5"></path></svg><input id="search" type="search" placeholder="Search role, company or technology"></label><label class="sr-only" for="category">Role direction</label><select id="category"><option value="all">All directions</option><option value="Developer">Developer</option><option value="Support">Support</option><option value="Graduate / QA">Graduate / QA</option></select></div>
+            <div class="filter-row" role="group" aria-label="Sample role filters"><button class="filter active" data-filter="all" aria-pressed="true">All roles</button><button class="filter" data-filter="explore" aria-pressed="false">Worth exploring</button><button class="filter" data-filter="verify" aria-pressed="false">Verify first</button><span id="result-count" aria-live="polite"></span></div>
+            <div id="roles" class="roles"></div>
+            <div class="board-footnote">An assessment is a next-action suggestion, not a prediction of being hired.</div>
+          </div>
+          <section id="source-panel" hidden aria-label="Illustrative source outcomes"><div class="source-summary"><h4>A failed request is not a closed job.</h4><p>In the private application, each source has its own result. Failed requests preserve old records and verification times. These outcomes are illustrative.</p></div><table><caption>Fictional update run</caption><thead><tr><th>Source</th><th>Outcome</th><th>What happens</th></tr></thead><tbody><tr><td>Example official feed A</td><td><span class="badge green">Success</span></td><td>Normalize verified records</td></tr><tr><td>Example official feed B</td><td><span class="badge amber">Unavailable</span></td><td>Keep previous records unchanged</td></tr><tr><td>External research task</td><td><span class="badge neutral">Separate process</span></td><td>Write sourced, validated updates</td></tr></tbody></table><p class="source-note">A saved schedule describes intent. A completed run is evidence of an update.</p></section>
+          <p class="sr-only" id="announcement" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="decisions wrap" id="decisions" aria-labelledby="decisions-heading"><div class="section-title"><div><p class="eyebrow">Inside the implementation</p><h2 id="decisions-heading">Small rules. Meaningful consequences.</h2></div></div><div class="decision-grid"><article><span class="decision-kicker">Data quality</span><h3>Let old information age.</h3><p>Open roles become unverified after 72 hours without a source check. Date-only deadlines follow the Auckland calendar day.</p><span class="code-label">Domain rules + time-zone tests</span></article><article><span class="decision-kicker">Failure behavior</span><h3>Keep failure visible.</h3><p>Source-level outcomes show what worked. A network error preserves historical records instead of silently closing opportunities.</p><span class="code-label">Feed normalization + run log</span></article><article><span class="decision-kicker">Data boundaries</span><h3>Protect personal progress.</h3><p>Market ingestion and owner-scoped applications use separate write paths. Research updates leave application notes and statuses alone.</p><span class="code-label">D1 + visitor-scoped records</span></article></div></section>
+
+    <section class="scope wrap" id="scope"><div><p class="eyebrow">A complete personal vertical slice</p><h2>Built to explain.<br>Scoped honestly.</h2><p>The private application combines a React UI, Worker route handlers, validation, persistence and external research updates.</p></div><div class="scope-details"><div><h3>Verified during export</h3><p>Six existing domain tests, TypeScript checking, a production build and local database setup with synthetic fixtures.</p></div><div><h3>Current boundaries</h3><p>Five configured official feeds. Rule-based assessments. A private hosting gateway. No claim of market-wide coverage, hiring probability or commercial scale.</p></div><div><h3>Development workflow</h3><p>AI-assisted personal project, built on a Sites/Vinext starter. Public material documents implemented behavior; the application source and personal data remain private.</p></div></div></section>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark" href="#"><span class="brand-mark" aria-hidden="true">N</span>Next Chapter</a><p>Clarity for the next step.</p><span>Personal project · Public case study</span></footer>
+</body>
+</html>
