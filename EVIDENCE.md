@@ -15,7 +15,8 @@ Prepared from the current private Site source export on 31 December 2026 (Pacifi
 | Owner-scoped application records | `app/api/jobs/route.ts` | Source inspection; no authorization penetration test |
 | Schema migrations | `db/schema.ts`, `drizzle/` | Local D1 migration and synthetic seed checked during export preparation |
 | Weekly report storage and external update contract | `lib/update-guide.ts`, `app/api/updates/route.ts` | Implemented contract; not a claim of uninterrupted scheduled execution |
-| Type and build compatibility | `package.json`, `vite.config.ts` | TypeScript check and production build passed with the existing installed dependency tree |
+| Type and build compatibility | `package.json`, `vite.config.ts` | Local TypeScript check and production build passed; the private GitHub Actions workflow also completed successfully |
+| Clean-install CI | `.github/workflows/ci.yml` | GitHub Actions run 1 passed after upload: locked install, six domain tests, TypeScript and production build |
 
 ## Existing automated tests
 
@@ -28,7 +29,7 @@ Six Node tests cover:
 5. Canonicalization removes tracking parameters and unsafe URL schemes are rejected.
 6. Feed normalization filters locations and preserves eligibility uncertainty.
 
-These tests are intentionally reported as six tests, rather than an invented coverage percentage. A clean network install and GitHub-hosted workflow are separate checks; neither is implied by the local validation.
+These tests are intentionally reported as six tests, rather than an invented coverage percentage. The GitHub-hosted workflow subsequently passed its clean locked install and validation steps. Detailed workflow logs remain in the private application repository.
 
 ## Authorship and presentation
 

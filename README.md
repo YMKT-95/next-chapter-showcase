@@ -54,7 +54,7 @@ The runtime is Vinext/Vite on a Cloudflare Worker through ChatGPT Sites, using N
 
 ## Validation and honest limits
 
-The prepared source export passed its six existing domain tests, TypeScript checking and a production build. See [the evidence matrix](EVIDENCE.md) for the scope and source references. GitHub CI has been configured in the private project but is not claimed as executed until a hosted run completes.
+The prepared source export passed its six existing domain tests, TypeScript checking and a production build. See [the evidence matrix](EVIDENCE.md) for the scope and source references. The private project's GitHub Actions workflow also completed successfully after upload, covering a clean locked dependency install, the domain tests, TypeScript checking and the production build.
 
 This is a personal MVP with five configured official feeds, deterministic assessment rules and curated research. It does not cover the whole job market or predict hiring probability. Its production market APIs depend on a private hosting gateway. A standalone public deployment requires additional authentication. Run-ID retry protection has a concurrent-writer race; feed updates are bounded at 100 records.
 
