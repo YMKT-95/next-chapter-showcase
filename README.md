@@ -6,7 +6,7 @@
 
 Next Chapter is a private dashboard for navigating New Zealand entry-level IT opportunities. It combines source-linked job research, explainable fit/gap notes, market reports and application follow-up. The full application source and personal records remain private. This repository is its public case study.
 
-**[Open the interactive case study](docs/index.html)** · [Architecture](ARCHITECTURE.md) · [Implementation evidence](EVIDENCE.md) · [CV wording](CV.md)
+**[Open the interactive case study](docs/index.html)** · [Architecture](ARCHITECTURE.md) · [Implementation evidence](EVIDENCE.md)
 
 For a browser preview, download this repository and open `docs/index.html`, or enable GitHub Pages from `main` → `/docs`. The relative HTML link above opens the source file on GitHub until Pages is enabled.
 
@@ -66,7 +66,6 @@ The project reflects my career-change context and requirements: widening the sea
 
 - An English case study, architecture notes and implementation evidence.
 - A static, responsive case-study page with an interactive synthetic sample.
-- CV-ready wording and interview discussion prompts.
 - No private application source, runtime credentials, database exports or real application history.
 
 This repository is a portfolio showcase, not an open-source release of the private application. Third-party names identify technologies used; no affiliation or endorsement is implied.
